@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Evergreen Landscapes</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Evergreen Landscapes</h1>
+    <p class="tagline">Turning Lawns Into Landscapes</p>
+  </header>
+
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="services" class="services">
+    <h2>Our Services</h2>
+    <div class="service-item">
+      <img src="https://images.unsplash.com/photo-1585325701964-17b2c39a2d38" alt="Lawn Care" />
+      <div>
+        <h3>Lawn Maintenance</h3>
+        <p>Keep your yard lush and green with regular mowing, trimming, and fertilization.</p>
+      </div>
+    </div>
+    <div class="service-item">
+      <img src="https://images.unsplash.com/photo-1556911220-e15b29be8c03" alt="Garden Design" />
+      <div>
+        <h3>Landscape Design</h3>
+        <p>Custom garden and yard designs to suit your home and lifestyle.</p>
+      </div>
+    </div>
+    <div class="service-item">
+      <img src="https://images.unsplash.com/photo-1582034986324-8e34f370e3d7" alt="Hardscaping" />
+      <div>
+        <h3>Hardscaping</h3>
+        <p>Stone paths, patios, retaining walls, and other permanent features built with care.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <h2>About Us</h2>
+    <p>Evergreen Landscapes has served the local community for over 10 years. Our experienced team of designers and landscapers are passionate about creating outdoor spaces that are both beautiful and functional. Whether it’s a simple lawn care plan or a full outdoor transformation, we bring your vision to life.</p>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <form onsubmit="handleSubmit(event)">
+      <input type="text" id="name" placeholder="Your Name" required />
+      <input type="email" id="email" placeholder="Your Email" required />
+      <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Evergreen Landscapes. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
